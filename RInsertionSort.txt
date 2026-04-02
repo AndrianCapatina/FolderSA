@@ -1,0 +1,64 @@
+Testul 1 (In Ordinea: Sortat, Semi-Sortat, Descrescator):
+
+Timp Executie: 0.0008145 secunde.
+
+
+Timp Executie: 0.0002082 secunde.
+
+
+Timp Executie: 0.0009770 secunde.
+
+Testul 2 (In Ordinea: Sortat, Semi-Sortat, Descrescator):
+
+Timp Executie: 0.0847571 secunde.
+
+
+Timp Executie: 0.0197180 secunde.
+
+
+Timp Executie: 0.0818556 secunde.
+
+Testul 3 (In Ordinea: Sortat, Semi-Sortat, Descrescator):
+
+Timp Executie: 8.4368145 secunde.
+
+
+Timp Executie: 2.0908754 secunde.
+
+
+Timp Executie: 8.1520303 secunde.
+
+Testul 4 (In Ordinea: Sortat, Semi-Sortat, Descrescator):
+
+Timp Executie: 33.7177670 secunde.
+
+
+Timp Executie: 8.6169162 secunde.
+
+
+Timp Executie: 33.1400001 secunde.
+
+Testul 5 (In Ordinea: Sortat, Semi-Sortat, Descrescator):
+
+Timp Executie: 55.1645883 secunde.
+
+
+Timp Executie: 13.5961549 secunde.
+
+
+Timp Executie: 52.5112380 secunde.
+
+Testul 6 (In Ordinea: Sortat, Semi-Sortat, Descrescator):
+
+Timp Executie: 77.2820129 secunde.
+
+
+Timp Executie: 18.9140809 secunde.
+
+
+Timp Executie: 75.0696413 secunde.
+
+Testul 7 (In Ordinea: Sortat, Semi-Sortat, Descrescator):
+Testul 8 (In Ordinea: Sortat, Semi-Sortat, Descrescator):
+Testul 9 (In Ordinea: Sortat, Semi-Sortat, Descrescator):
+Testul 10 (In Ordinea: Sortat, Semi-Sortat, Descrescator):
